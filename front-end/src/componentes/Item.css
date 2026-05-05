@@ -1,0 +1,31 @@
+.Item-Caixa{
+    background-color: #8ebdb6;
+    margin: 8px 0;
+    padding: 10px 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    color: black;
+    align-items: center;
+    border: 2px solid black;
+}
+
+.Item-Titulo{
+    cursor: pointer;
+}
+
+.Botao-Remover{
+    background-color: #8ebdb6;
+    border: none;
+    color:brown;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.Editar-Botao{
+    background-color: #8ebdb6;
+    border: none;
+    color:burlywood;
+    font-size: 20px;
+    cursor: pointer;
+}

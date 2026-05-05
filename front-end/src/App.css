@@ -1,0 +1,10 @@
+.caixa {
+  border:2px solid black;
+  max-width: 500px;
+  min-height: 100px;
+  align-content: center;
+  padding: 20px;
+  margin: 30px auto;
+  border-radius: 15px;
+  background-color:#195e63;
+}

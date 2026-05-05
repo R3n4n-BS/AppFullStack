@@ -1,0 +1,11 @@
+.Botao {
+    background-color: #063940;
+    margin: 0 6px;
+    height: 35px;
+    width: 90px;
+    padding: 0 10px;
+    color: ghostwhite;
+    font:16px bolder;
+    cursor: pointer;
+    border: 2px solid black;
+}
